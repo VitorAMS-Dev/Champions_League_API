@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Real Madrid", "country": "Espanha", "coach": "Carlo Ancelotti", "group": "A", "points": 15 },
+  { "id": 2, "name": "Manchester City", "country": "Inglaterra", "coach": "Pep Guardiola", "group": "A", "points": 13 },
+  { "id": 3, "name": "Bayern de Munique", "country": "Alemanha", "coach": "Vincent Kompany", "group": "B", "points": 14 },
+  { "id": 4, "name": "Paris Saint-Germain", "country": "França", "coach": "Luis Enrique", "group": "B", "points": 12 },
+  { "id": 5, "name": "Inter de Milão", "country": "Itália", "coach": "Simone Inzaghi", "group": "C", "points": 11 },
+  { "id": 6, "name": "Borussia Dortmund", "country": "Alemanha", "coach": "Nuri Şahin", "group": "C", "points": 9 }
+]

@@ -1,0 +1,7 @@
+[
+  { "id": 1, "round": "Fase de Liga - Rodada 6", "date": "2026-01-28", "homeClubId": 1, "awayClubId": 3, "homeGoals": 2, "awayGoals": 1, "status": "finished" },
+  { "id": 2, "round": "Fase de Liga - Rodada 6", "date": "2026-01-28", "homeClubId": 2, "awayClubId": 4, "homeGoals": 3, "awayGoals": 3, "status": "finished" },
+  { "id": 3, "round": "Fase de Liga - Rodada 6", "date": "2026-01-29", "homeClubId": 5, "awayClubId": 6, "homeGoals": 1, "awayGoals": 0, "status": "finished" },
+  { "id": 4, "round": "Oitavas de Final - Ida", "date": "2026-02-18", "homeClubId": 1, "awayClubId": 2, "homeGoals": 0, "awayGoals": 0, "status": "scheduled" },
+  { "id": 5, "round": "Oitavas de Final - Ida", "date": "2026-02-18", "homeClubId": 3, "awayClubId": 4, "homeGoals": 0, "awayGoals": 0, "status": "scheduled" }
+]

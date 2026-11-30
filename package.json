@@ -1,0 +1,22 @@
+{
+  "name": "champions-league-api",
+  "version": "1.0.0",
+  "description": "API REST de estatísticas da UEFA Champions League, com Express + TypeScript em arquitetura em camadas",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts"
+  },
+  "keywords": ["express", "typescript", "rest-api", "champions-league"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.9",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.5.3"
+  }
+}
